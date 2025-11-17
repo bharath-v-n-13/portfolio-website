@@ -5,9 +5,9 @@ export const projectData = [
     img: "/project1.png"
   },
   {
-    title: "E-commerce UI",
-    desc: "Responsive shopping UI with dynamic components.",
-    img: "/project2.png"
+    title: "SpliTiO",
+    desc: "Responsive Smart Expense Money Splitter.",
+    img: "/smart.png"
   },
   {
     title: "Admin Dashboard",
